@@ -7,4 +7,10 @@ Voor de eerste opdracht heb ik een concept bedacht die voor de kinderen bedoelt 
 -Soort object (in mijn geval kleding)
 -Foto van het object.
 
+De object wordt random gekozen uit de data.
+
+##Schets:
+je kunt hier mijn schets bekijken
+https://drive.google.com/file/d/187LtbOvJSZ9yVC12Ni6zueD-IFAUUdo7/view?usp=sharing
+
 
