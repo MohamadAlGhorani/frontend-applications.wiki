@@ -26,15 +26,6 @@ SELECT ?obj ?objLabel ?link ?title ?placeName  WHERE {
 Maar blijkbaar had ik verkeerde data gekregen ik wilde alleen objecten die kleding zijn maar door de vorige query had ik alle soort objecten. En dat komt dat ik een regel verkeerd heb geschreven. Volgende query is de goede query die de gewenste resultaat aanbiedt.
 
 ```
-#+ summary: Get all subjects through edm:isRelatedTo
-
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX dc: <http://purl.org/dc/elements/1.1/>
-PREFIX dct: <http://purl.org/dc/terms/>
-PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-PREFIX edm: <http://www.europeana.eu/schemas/edm/>
-PREFIX foaf: <http://xmlns.com/foaf/0.1/>
-
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 PREFIX dct: <http://purl.org/dc/terms/>
