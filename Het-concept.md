@@ -6,7 +6,7 @@ Voor de eerste opdracht heb ik een concept bedacht die voor de kinderen bedoelt 
 * Titel van het object(volgens Ivo is de titel hetzelfde als de beschrijving en veel van de objecten bevatten geen * Beschrijving).
 * Soort object (in mijn geval kleding)
 * Foto van het object.
-
+* Soort object "thema"
 De object wordt random gekozen uit de data.
 
 ## Schets:
