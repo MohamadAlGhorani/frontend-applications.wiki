@@ -15,7 +15,7 @@ Hieronder kan je de typescript code lezen:
       this.score = parseInt(localStorage.getItem("userScore"));
     }
 
-// localStorage aanpassen en terug zitten in de variabels om het waarde geprint te worden op de voorkant
+// localStorage aanmaken, aanpassen en terugzetten in de variabels om het waarde geprint te worden op de voorkant
       this.scoreGetal = parseInt(localStorage.getItem("userScore"));
       this.scoreCheck = this.scoreGetal + 1;
       localStorage.setItem("userScore", this.scoreCheck);
