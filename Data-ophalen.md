@@ -1,1 +1,2 @@
-hello
+Nadat ik de tutorial heb gevolgd en de SPARQUL query heb geschreven, ben ik meteen begonnen met het data binnenhalen zodat ik met het logica bouwen kan beginnen. Aan het begin was het een beetje onduidelijk hoe het precies in Angular Data binnen kan halen met een query. Iedereen in het groepje van Angular heeft geprobeerd en niemand kon het oplossen. Daarna zatten we samen om het probleem te fixen. Door het query in de eindpoint te plaatsen, JSON te kiezen in de drop down menu en op run query te klikken, hebben we een API gekregen met JSON Data erin. 
+
