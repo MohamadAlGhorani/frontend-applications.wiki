@@ -47,3 +47,4 @@ SELECT ?obj ?objLabel ?link ?title ?placeName  WHERE {
   FILTER langMatches(lang(?title), "ned")
 } 
 ```
+Voor mijn concept heb ik data nodig van drie gebieden daarom heb ik de vorige query drie keer gebruikt elke keer voor een gebied. Daarna heb ik de resultaten van de drie queries in een resultaat opgeslagen in mijn script
