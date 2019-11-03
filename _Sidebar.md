@@ -11,7 +11,7 @@
 **Tweede week**
 
 * [Angular "data koppelen aan componenten"](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Data-koppelen-aan-componenten)
-* [Styling met scss](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Styling-met-scss)
+* [Styling met scss en het design van mijn spel](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Styling-met-scss)
 * [Local storage](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Local-storage)
 * [Deploy met Netlify](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Deploy)
 * [Angular reflectie](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Angular-reflectie)
