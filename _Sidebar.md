@@ -10,7 +10,7 @@
 
 **Tweede week**
 
-* [Angular Data koppelen aan componenten](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Data-koppelen-aan-componenten)
+* [Angular "data koppelen aan componenten"](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Data-koppelen-aan-componenten)
 * [Styling met scss](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Styling-met-scss)
 * [Local storage](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Local-storage)
 * [Deploy met Netlify](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Deploy)
