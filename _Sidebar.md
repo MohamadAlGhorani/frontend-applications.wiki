@@ -5,11 +5,13 @@
 * [Het concept](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Het-concept)
 * [SPARQUL](https://github.com/MohamadAlGhorani/frontend-applications/wiki/SPARQL)
 * [Angular tutorial](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Angular-tutorial)
+* [Typescript onderzoek](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Typescript-onderzoek)
 * [Data ophalen](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Data-ophalen)
 
 **Tweede week**
 
 * [Angular Data koppelen aan componenten](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Data-koppelen-aan-componenten)
+* [Styling met scss](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Styling-met-scss)
 * [Local storage](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Local-storage)
 * [Deploy met Netlify](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Deploy)
 * [Angular reflectie](https://github.com/MohamadAlGhorani/frontend-applications/wiki/Angular-reflectie)
