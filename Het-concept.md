@@ -10,7 +10,6 @@ Voor de eerste opdracht heb ik een concept bedacht die voor de kinderen bedoelt 
 De object wordt random gekozen uit de data.
 
 ## Schets:
-je kunt hier mijn schets bekijken
-https://drive.google.com/file/d/187LtbOvJSZ9yVC12Ni6zueD-IFAUUdo7/view?usp=sharing
+![schets](https://user-images.githubusercontent.com/45425087/68086937-35354380-fe51-11e9-9d59-d35a3ec346a4.jpg)
 
 
