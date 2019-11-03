@@ -10,4 +10,4 @@ ik heb de kleuren gebruikt. Daarnaast heb ik de stijl van de knopen gemaakt zoal
 Om een beetje het spel ook iets van mijn stijl te maken heb ik een loading animatie toegevoegd die ik het gevonden heb en die heel goed past bij de huisstijl van de volkenkunde museum website.
 Daarnaast heb ik extra kleur toegevoegd aan de huisstijl om de kinderen meet te betrokken.
 
-De animatie gif is gemaakt door [Mohammad Amiri](https://dribbble.com/shots/2151363-Animated-Loading-1#shot-description) 
+De loading gif is gemaakt door [Mohammad Amiri](https://dribbble.com/shots/2151363-Animated-Loading-1#shot-description) 
