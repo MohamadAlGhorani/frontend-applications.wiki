@@ -7,5 +7,7 @@ Als je meer over Sass wil weten [klik hier](https://sass-lang.com/documentation)
 
 Ik heb voor het Design van mijn spel het huisstijl gebruikt van de volkenkunde museum website.
 ik heb de kleuren gebruikt. Daarnaast heb ik de stijl van de knopen gemaakt zoals wat ze in hun website doen.
-Om een beetje het spel ook iets van mijn stijl te worden heb ik een loading animatie toegevoegd die ik het gevonden heb en die heel goed past bij de huisstijl van de volkenkunde museum website.
-Daarnaast heb ik extra kleur toegevoegd om de kinderen meet te betrokken.
+Om een beetje het spel ook iets van mijn stijl te maken heb ik een loading animatie toegevoegd die ik het gevonden heb en die heel goed past bij de huisstijl van de volkenkunde museum website.
+Daarnaast heb ik extra kleur toegevoegd aan de huisstijl om de kinderen meet te betrokken.
+
+De animatie gif is gemaakt door [Mohammad Amiri](https://dribbble.com/shots/2151363-Animated-Loading-1#shot-description) 
